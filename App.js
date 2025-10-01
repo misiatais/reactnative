@@ -1,10 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, TextComponent, View } from 'react-native';
+import Texto from './components/texto';
+import Botao from './components/butao';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Texto/>
+      <Botao/>
       <StatusBar style="auto" />
     </View>
   );
